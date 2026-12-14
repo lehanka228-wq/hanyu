@@ -1,0 +1,14 @@
+{
+  "name": "汉语冲刺 — тренажёр китайского",
+  "short_name": "汉语冲刺",
+  "description": "Персональный тренажёр китайских слов с интервальным повторением и экзаменационным режимом.",
+  "lang": "ru",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1ea",
+  "theme_color": "#c8402a",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
